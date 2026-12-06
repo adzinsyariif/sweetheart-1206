@@ -1,0 +1,3 @@
+[![b](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0.svg)](https://make.fun/c/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
+[![r](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0/adzinsyariif/sweetheart-1206/rank.svg)](https://make.fun/c/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
+[![w](https://make.fun/badge/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0/adzinsyariif/sweetheart-1206/reward.svg)](https://make.fun/c/u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0)
